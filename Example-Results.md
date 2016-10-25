@@ -26,7 +26,7 @@ _Output sedcat metrics:_
 
 **QUALITY OF UNIT TESTING:** considering combination of explained input metrics, sedcat computes the percentage of quality based on rule bases using trapezoidal and singleton functions for input metrics types. In other words, the values for input metrics are transformed dynamically to linguistic labels and are classified depending of rule bases on each analysis.
 
-**IMPROVEMENT ACTIONS:** in the same way that quality of unit testing, sedcat uses another expert system that computes actions. In these case, the system output result is a number, that corresponds with a established singleton set of possibles actions. The associated message to number is extracted from a properties file which can be seen in [expertSystemActions.properties](https://github.com/alansastre/sedcat-plugin/blob/master/src/main/resources/org/sonar/l10n/expertSystemActions.properties)
+**IMPROVEMENT ACTIONS:** in the same way that quality of unit testing, sedcat uses another expert system that computes actions. In this case, the system output result is a number, that corresponds with a established singleton set of possibles actions. The associated message to number is extracted from a properties file which can be seen in [expertSystemActions.properties](https://github.com/alansastre/sedcat-plugin/blob/master/src/main/resources/org/sonar/l10n/expertSystemActions.properties)
 
 Expert systems have been developed with the fuzzy system development environment [Xfuzzy](http://www2.imse-cnm.csic.es/Xfuzzy/index.html).
 
