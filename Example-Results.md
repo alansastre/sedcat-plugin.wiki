@@ -29,6 +29,7 @@ _Output sedcat metrics:_
 
 Expert systems have been developed with the fuzzy system development environment [Xfuzzy](http://www2.imse-cnm.csic.es/Xfuzzy/index.html).
 
+<br/>
 Regarding to image projects:
 
 **jsoup:** coverage is **75.3%** and mutations coverage **58.7%**, this shows that a part achieved code isn't tested. The remaining parameters are correct.
