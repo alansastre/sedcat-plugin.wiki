@@ -45,4 +45,4 @@ Regarding to image projects:
 
 **Retrofit (Parent):** This case quality is similarly to last project, but parameters values are different. Unit test success and coverage are lower, however complexity is ok.
 
-**ScribeJava OAuth Library:** this case is similar to mustache.java project results
+**ScribeJava OAuth Library:** this case is similar to mustache.java project results.
