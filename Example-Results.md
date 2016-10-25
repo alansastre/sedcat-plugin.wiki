@@ -20,7 +20,7 @@ _Input metrics chosen are:_
 
 **CMPX/CLASS:** is average complexity by class in project. Complexity is a factor to consider when doing unit testing. A project with high complexity requires hard tests and therefore these tests are more difficult to maintain. If complexity exceeds default value (30) it will be a parameter to fix. However, from general settings the user can change the default value to consider.
 
-
+<br/>
 _Output sedcat metrics:_
 
 **QUALITY OF UNIT TESTING:** considering combination of explained input metrics, sedcat computes the percentage of quality based on rule bases using trapezoidal and singleton functions for input metrics types. In other words, the values for input metrics are transformed dynamically to linguistic labels and are classified depending of rule bases on each analysis.
