@@ -33,7 +33,7 @@ Expert systems have been developed with the fuzzy system development environment
 <br/>
 Regarding to image projects:
 
-**jsoup:** coverage is **75.3%** and mutations coverage **58.7%**, this shows that a part achieved code isn't tested. The remaining parameters are correct.
+**jsoup:** coverage is **75.3%** and mutations coverage **58.7%**, this shows that a part achieved code isn't tested. The remaining parameters are correct so Quality is **45%**.
 
 **libGDX Parent:** coverage is **0.7%** and mutations coverage is **0.6%** and in addition number of test is slow in relation to code lines. Quality is **5%** because unit test success are **100%** and complexity is ok.
 
