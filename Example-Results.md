@@ -6,6 +6,7 @@ Here are a few examples of sedcat results:
 
 From left to right, the first column corresponds to real projects hosted on github on which has been tested the plugin. The following six columns shows the input metrics for sedcat expert systems. Two last columns represent sedcat metrics, **quality of unit testing** and **improvement actions**. 
 
+<br/>
 _Input metrics chosen are:_
 
 **UTS SUCCESS:** is Unit Test Success, main metric in unit testing that represents the percentage of unit tests that has been passed.
