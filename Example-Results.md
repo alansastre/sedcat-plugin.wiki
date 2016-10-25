@@ -43,6 +43,6 @@ Regarding to image projects:
 
 **Okio (Parent):** high values for success, coverage and mutations. But in this case, complexity is very high. So quality doesn't rate high (**44.7%**) and complexity must be the first parameter to fix.
 
-**Retrofit (Parent):** This case quality is similarly to last project, but parameters values are different. Unit test success and coverage are lower, however complexity is ok.
+**Retrofit (Parent):** quality is similarly to last project, but parameters values are different. Unit test success and coverage are lower, however complexity is ok.
 
 **ScribeJava OAuth Library:** this case is similar to mustache.java project results.
